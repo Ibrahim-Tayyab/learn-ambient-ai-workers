@@ -56,7 +56,7 @@
 - **C.** Look for the order in the dealer's list first
 - **D.** Send the same order again, with a new key
 
-**6.** Tanti Watch in Rajshahi warns weaving mills when yarn will come late. A mill that isn't warned stands still for a day. The owner reads every warning, and too many of them make the owner switch the worker off. Four sets of rules ran on the same month, in which yarn was late 12 times:
+**6.** Tanti Watch in Rajshahi warns weaving mills when yarn will come late. A mill that isn't warned stands still for a day. The owner reads every warning, and switches the worker off if there are more than 30 in a month. Four sets of rules ran on the same month, in which yarn was late 12 times:
 
 ```text
 Rules    Warnings sent   Of these, yarn really late

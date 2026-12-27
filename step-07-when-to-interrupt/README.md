@@ -263,8 +263,8 @@ Days 1 to 10    labelled by the shops' owner before the run
 Days 11 to 20   labelled by Petra, beside the list of alerts
 Day 4           van for 12:00 cancelled at 09:00, alert at 13:30,
                 counted as caught
-Day 8           mail service down, a cancelled order missed,
-                counted as missed
+Day 8           worker's mail connection failed during the run,
+                a cancelled order missed, counted as missed
 Day 13          nothing material, no alert, counted as quiet day
 ```
 

@@ -29,7 +29,7 @@
 
 **2.** The founders can test one assumption this week. Which one is still open, and could end the idea? *Choose one.*
 
-- **A.** That the state accepts papers from a firm that is no office
+- **A.** That the state accepts papers from a firm that isn't an architect's office
 - **B.** That a model can read the plans of a house this old
 - **C.** That owners pay 400 euros for a finished application
 - **D.** That a builder makes a cost plan for owners who come alone
@@ -641,7 +641,7 @@ What should the founder look at first? *Choose one.*
 > **Constraints**
 >
 > 1. A telescope refuses a command when the start time in it has passed. At 6 a.m., it sends a list of the pictures that it took.
-> 2. A request has a fixed price. A picture too many costs nothing extra, and makes the result a little better.
+> 2. A request has a fixed price. One picture more than ordered costs nothing extra, and makes the result a little better.
 > 3. One request in six aims at the wrong spot in the sky. Only the astronomers can see this, and one picture is enough for it.
 
 **58.** At 23:05 the worker sends a command for a picture at 23:10, and crashes before it saves the answer. It comes back at 00:10, and the sky is clear. What should it do about this picture? *Choose one.*

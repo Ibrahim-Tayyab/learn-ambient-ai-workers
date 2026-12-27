@@ -38,4 +38,4 @@ It never runs the Academy's own mocks or the exam guide's sample questions, neve
 
 The skill reads the book from its website, [agentfactory.panaversity.org](https://agentfactory.panaversity.org/). In the Code tab it reaches the book through your computer's network. In the chat tab, in **Settings → Capabilities**, turn on code execution and allow network access for code, with `agentfactory.panaversity.org` among the allowed domains (or all domains), upload `skills/practice-questions-skill.zip`, and start a new chat. The first time in a chat it runs its self-test (45 tests); if that fails, don't trust it.
 
-In the chat tab the skill can't see your folder. Attach the step's `README.md` when it asks, or run it in a session in your fork instead.
+In the chat tab the skill can't see your folder. Attach the step's `README.md` when it asks, or run it in a session in your fork instead. Sit the mocks on their own pages, on paper or in a session in your fork, not in the chat tab, because it can't save your answers in your fork.

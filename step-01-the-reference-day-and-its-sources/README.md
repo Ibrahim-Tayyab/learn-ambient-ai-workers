@@ -76,7 +76,6 @@ An ambient worker is judged by what it does when nobody is watching. If "done" i
 ## Prerequisites
 
 - [Step 00: Readiness Check](../step-00-readiness-check/), tagged `step-00-done`, with its tests and evals passing
-- [Step 00](../step-00-readiness-check/), tagged `step-00-done`
 - Your Ledger Desk fork from the Academy, with its last step's tests and evals passing
 - [The ambient worker](../docs/ambient-worker.md) and [Ledger Desk's reference day](../docs/reference-day.md)
 
