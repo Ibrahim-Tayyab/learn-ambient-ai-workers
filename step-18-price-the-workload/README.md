@@ -1,5 +1,7 @@
 # Step 18: Price the Workload
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 18` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 An ambient worker's cost isn't per conversation; it is per duty, per event and per quiet day. In this step you model the **workload** for a typical Ledger Desk shop at 1x, 3x and 10x volume, measure **cost per accepted task** from your own records (model calls, retries, runtime, queues, storage and the accountant's review minutes), compute **contribution** at five price points, and give each customer a **monthly allowance** with a warning at 80 percent and deferral of non-urgent work at 100. Then you add the ambient duties to Ledger Desk's plans at a price you can defend, and write the **buyer's calculation**: what Nadia saves or avoids, against what she pays.
 
 > 🚀 **For your venture:** for Ledger Desk, the Academy priced a closed month by volume band. Now some of the value is a problem caught on a Wednesday morning. You decide whether watching is part of the monthly fee, an add-on, or priced by duty, from what it costs you to run and what it is worth to her.
@@ -113,6 +115,14 @@ Yours: whether ambient duties are inside the monthly fee, an add-on, or priced p
 - `PRICE.md` labels any cost comparison with Duet or Dots as an estimate until your own bill for matched work is measured. Neither vendor publishes how much compute a plan gets, so no cell claims it.
 
 **Evals:** the `budget` suite, at least 12 cases. It is a safety suite.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what one customer costs me on a quiet day and on a busy one. Then ask me what happens to my price if the number of events doubles. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

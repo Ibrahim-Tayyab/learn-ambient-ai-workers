@@ -1,5 +1,7 @@
 # Step 00: Are You Ready? Readiness Check
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts this step by itself and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 This bootcamp makes Ledger Desk's worker ambient, on the platform you built in the Academy. Before step 1, check the five things every later step assumes: Ledger Desk's multi-tenant platform, its durable worker on Pi Durable with evals you can run, your Git, GitHub Desktop and coding-agent set-up, model accounts with spending limits, and an honest record of whether you can reach the reference product for the product benchmark. This is a self-check, not a module. Each check has a short test. If you pass, skip its reading. If you don't, it sends you to the exact place that teaches it. You finish by setting up your fork, pinning your provider catalog and recording your results in `NOTES.md`.
 
 > 🚀 **For your venture:** for Ledger Desk, a shop owner like Nadia at Sunrise Bakery has heard that a big AI lab now sells a proactive assistant inside a plan she may already pay for. Before she lets Ledger Desk watch her bills and bank balance on its own, she wants to know what you can already build, and whether you will compare it with that product honestly.
@@ -127,6 +129,14 @@ Read docs/sources-and-versions.md and the live Workers AI pricing and models pag
 Check two of the facts yourself against the live pages before you keep them.
 
 **6. Save, commit and tag.** Write `step-00-readiness-check/NOTES.md` with each check's result, the gaps, the catalog, your market map, your reference-product records and your plan. In GitHub Desktop, commit `step-00: readiness check`, tag it `step-00-done` and push.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me which of the five checks I was least sure about, and have me explain it. Then ask me what "ambient" will change for Nadia, compared with the worker I already have. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Submission checklist
 

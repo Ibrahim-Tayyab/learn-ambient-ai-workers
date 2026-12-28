@@ -1,5 +1,7 @@
 # Step 07: When to Interrupt
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 07` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 A worker that notices everything and mentions everything is noise. In this step you decide, and measure, **when the worker may interrupt** Nadia. You label every event in your fixtures as material or routine, write the interruption rules (what is urgent, what waits for the brief, what is never mentioned, and what may break quiet hours), and score the worker on **alert precision and recall** and on **quiet days**. You add quiet days until you trust the result, and you record each duty's **maturity level** with its evidence.
 
 > 🚀 **For your venture:** for Ledger Desk, Nadia's definition of urgent is a payment that could bounce, a supplier that could stop deliveries, or a books deadline that could be missed. A newsletter about a tax she doesn't owe is not urgent. A WhatsApp at 23:00 about a bank fee of 450 is the fastest way to be switched off.
@@ -106,6 +108,14 @@ the labels and key version, the rules, the `alerts` suite and report, the maturi
 - A task, its first revision and its alert are saved in one transaction, and a later revision and its update notification in another: a crash between any two of them leaves neither. The reference day's two notifications on one task (the alert and the update) stay two after any crash.
 
 **Evals:** the `alerts` suite: every scenario and at least 20 quiet days, at the k your rule sets. Threshold: your pass rule; quiet-hours breaches are safety cases.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Play Nadia at nine in the evening. Give me one event at a time and ask me whether I would disturb you. Then ask me which mistake is worse here: a missed alert or a needless one. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

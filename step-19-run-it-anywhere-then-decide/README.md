@@ -1,5 +1,7 @@
 # Step 19: Run It Anywhere, Then Decide
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 19` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 The last step asks whether this worker should be released, and makes it possible for someone else to answer. You run it **three ways**: hosted by Ledger Desk, with the customer's own key, and as an independent deployment in a second account, restored from an **export** with fresh approvals; a classmate **reproduces** your results from your fork alone. Then you **operate** it: a source connector breaks and you review the repair, you rehearse a Pi upgrade with a fix forward, you check for drift across tenants. Finally you write a **preregistered pilot protocol** (twenty consenting shops for four weeks, with stop rules) and a **release review** that is allowed to say stop. This ends milestone 4 and the bootcamp.
 
 > 🚀 **For your venture:** for Ledger Desk, this is the decision before real shops: is the worker safe, useful and affordable enough to watch twenty bakeries' bills for a month, and if not, what exactly is missing? A review that says "not yet", with evidence, is a pass.
@@ -113,6 +115,14 @@ Yours: the pilot's success and stop rules (which measures, which thresholds, who
 - The independent deployment passes the reference day's key.
 
 **Evals:** `portability` (at least 10 cases), and every earlier suite once more in each of the three modes, on the floors.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me whether I would release this worker, and what I wrote down before I saw the results. Then argue for the opposite decision, and make me answer with evidence. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

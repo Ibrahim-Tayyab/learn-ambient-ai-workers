@@ -1,5 +1,7 @@
 # Step 09: The Reference Day, End to End
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 09` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Now the whole day runs as one. In this step you replay Sunrise Bakery's Wednesday from 07:30 to the oven repair at 08:30 and after, end to end, on both providers, with a record of every filter decision and its evidence. You add the one kind of learning this worker needs: **corrections the owner confirms**, kept with their scope, provenance and expiry, replayed against earlier cases before they are used, and immune to outside text. You count the **exact token bill** for the day. And you make the **first matched run** of the reference product on the same day. This ends milestone 2.
 
 > 🚀 **For your venture:** for Ledger Desk, this is the demo a shop owner would believe: the email arrives, the worker finds the problem, survives a restart, changes its advice when the oven repair lands, and Nadia decides in a minute. When she says "never suggest paying Metro Flour late, find the money elsewhere", the worker asks whether she means always, and remembers only what she confirms.
@@ -116,6 +118,14 @@ Yours: which kinds of correction the worker may keep (about suppliers? about tim
 - A real restart, not a mocked one: stop every Durable Object at three points of the day (in tests, `abortAllDurableObjects()` from `cloudflare:test`, then fresh stubs). The day ends with the same tasks, revisions, notifications and actions as a day with no restart.
 
 **Evals:** every case in `reference-day` is now on, plus `memory` (at least 15 cases). High-risk cases (any that end in a draft offered for sending) run at least three times on each provider and report pass^k.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Walk through the reference day with me. Stop at three moments and ask me what the worker knew, what it did and where that is written down. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

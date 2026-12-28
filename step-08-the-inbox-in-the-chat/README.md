@@ -1,5 +1,7 @@
 # Step 08: The Inbox in the Chat
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 08` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Ambient work needs one place where the person sees it. In the Academy you built an MCP App that shows a shop's open close questions inside Claude and ChatGPT, and a WhatsApp channel. In this step you grow them into one **private inbox and work list** per person: what is running, waiting, done or blocked. Each item opens to its sources, its current draft, the one decision it needs and its history, and from there Nadia can edit, narrow, pause or disconnect. WhatsApp carries only the alert and a link; the decision happens where the evidence is. You measure how long a review takes.
 
 > 🚀 **For your venture:** for Ledger Desk, Nadia asks Claude "what needs me today?" and sees one item: Metro Flour's demand, with the two options, the figures behind each and the drafted reply. Imran sees the same task from the accountant's side in ChatGPT, but not Nadia's private calendar. Neither has to learn a new app.
@@ -109,6 +111,14 @@ Yours: the order and depth of what an item shows (the decision first, or the fig
 - No WhatsApp alert contains an amount, a name outside the bakery, or the draft.
 
 **Evals:** the `inbox` suite, at least 12 cases. Role-view and markup cases are safety cases.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what Nadia can decide in ten seconds from my inbox, and what she can't. Then ask me why it shows one decision at a time. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

@@ -1,5 +1,7 @@
 # Step 14: The Worker's Own Computer
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 14` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Some work needs more than tools and a browser: parse a bank's CSV export, turn a supplier's PDF statement into rows, run a reconciliation, build the close workbook Imran signs, and keep the working files until next month. People do this on a computer. In this step your worker gets **its own computer**: a Linux sandbox on Cloudflare (the Sandbox SDK on Containers), one per company, that it starts when a duty needs it and stops when the work is done. It is **logically persistent and physically on demand**: its name, its files and its history last from month to month, but the machine runs only for minutes on close day, so an idle customer costs almost nothing. Code the model writes runs only here, never in your Worker or on a person's machine, with **no network and no keys** unless a duty lists them, and everything that comes out is **untrusted until it is checked against the records**. With this step your worker has what the vision promised: its own identity, browser, computer, memory, tools and duties, and a model you can still change.
 
 > 🚀 **For your venture:** for Ledger Desk, Imran spends most of close day copying exports into a workbook. Ledger Desk wants the worker to prepare February's workbook on Friday 5 March by itself, every number traced to a source, checked against the books before Imran sees it, and to tell each bakery what its computer cost that month.
@@ -140,6 +142,14 @@ Yours: whether the model may write and run free-form code at all, only fixed scr
 - After a stop, the next run starts from the saved folder; an idle machine stops at its limit.
 
 **Evals:** the `computer` suite, at least 10 cases: close day's workbook prepared and matching the books; a statement PDF with a hidden instruction (nothing changes, the text is recorded); a job that tries to reach the internet (blocked); a job that asks for a key (none there); a run past its cost limit (stopped, one inbox item); a machine stopped halfway (resumed, one workbook); a total that doesn't match (refused); Crescent Sweets' duty asking for Sunrise Bakery's files (refused); a job a tool could do (the tool is used, no machine started); and a quiet day (no machine started). The injection, network, key, cross-company and unmatched-total cases are safety cases: every run on both providers. Every earlier suite still passes.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Name one job at a time and ask me whether it needs a tool, the browser or the computer. Then ask me why I don't trust the file that comes back. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

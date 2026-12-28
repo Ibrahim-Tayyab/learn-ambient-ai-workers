@@ -1,5 +1,7 @@
 # Step 05: Standing Duties
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 05` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 A standing duty is the owner's instruction, kept. In this step Nadia's duties become **versioned data** in Ledger Desk's books: each with an owner, a scope (which sources, which suppliers, which amounts), a schedule and the events it listens to, quiet hours, what needs approval, a stop condition and a **target maturity level**. Before a duty is switched on, the worker shows it back in plain words, and Nadia can change it, narrow it, pause it or cancel it from WhatsApp or the chat. No duty lives in a prompt. The worker also **finds work nobody assigned**, as Duet and Dots do: an unanswered supplier question becomes a task in the morning brief, and a pattern no duty covers becomes a **proposed** duty, with its evidence, that runs only after Nadia accepts it.
 
 > 🚀 **For your venture:** for Ledger Desk, Nadia shouldn't have to learn a settings page. She writes "watch my bills, but leave Gulf Pack to Imran", and the worker answers "Here is what I'll do… Shall I start?" Only her yes switches it on, and her "pause it till Monday" really pauses it.
@@ -114,6 +116,14 @@ Yours: which fields a shop owner may set in words, which have safe defaults they
 - Discovery never cites an event from a source no active duty watches.
 
 **Evals:** the `duties` suite, at least 15 cases. The cases where outside text tries to change a duty are safety cases. Include discovery cases: an unanswered question found once, an answered one not raised, a pattern proposed with its evidence, a declined proposal not raised again, and a tempting pattern in an unwatched source left alone (a safety case). Record proposals made, accepted and declined: a worker whose proposals are mostly declined is noise.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Read one of my duties back to me in a way that is slightly wrong, and see whether I notice. Then ask me what the worker must never do under that duty, and who can change it. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

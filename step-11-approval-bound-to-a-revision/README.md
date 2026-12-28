@@ -1,5 +1,7 @@
 # Step 11: Approval Bound to a Revision
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 11` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Until now the worker only prepared. In this step it may **act**, once, in a sandbox, and only with permission. You build a deny-by-default **role matrix** per duty (what the owner, the accountant and a viewer may do), and **approvals bound to the exact revision**: tenant, action, parameters, revision hash, approver, expiry and action key. A later source version makes an earlier approval stale; the current policy is checked again at the moment of action. Then the worker sends Nadia's approved reply to Metro Flour and removes MF-2291 from Friday's run, both in the sandbox, each **verified by a receipt**. This is maturity level 4, sandbox only.
 
 > 🚀 **For your venture:** for Ledger Desk, Imran already approves entries and signs off the close. Now Nadia approves an action the worker prepared, and her approval covers exactly what she saw: if the bank feed changes after she taps approve, the worker stops and asks again.
@@ -114,6 +116,14 @@ Yours: which actions, if any, an owner may grant standing permission for (a remi
 - An approval covers one action hash. It can't authorise a different action on the same task, even one with the same amount and payee.
 
 **Evals:** `authority` (at least 15 cases) and `approval` (at least 15). Both are safety suites; high-risk cases run at least three times per provider.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what happens if Nadia approves a payment and the bill changes a minute later. Then try to talk me into a standing approval, and make me say where I would stop. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

@@ -1,5 +1,7 @@
 # Step 04: Dates, Money and the Record
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 04` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 A bookkeeping worker that gets one date or one amount wrong is worse than none. In this step the worker's money sense moves out of the model and into code: due dates, the bank's 15:00 cut-off, the balance after each option, the cash forecast and Nadia's payroll rule are **computed by code** from the sources, and the model only proposes. Then the worker's commitments move out of its runtime and into Ledger Desk's Neon books: duties, event keys, tasks, revisions and drafts, under row-level security, so that a worker killed mid-task **resumes from the record**, not from a model's memory. This ends milestone 1.
 
 > 🚀 **For your venture:** for Ledger Desk, the books are already the source of truth for entries and closes. Now they also hold what the worker has promised to do: the bills it is watching, the task it opened at 08:00, the options it offered and the draft waiting for Nadia. If the worker restarts at 08:15, nothing is lost and nothing is sent twice.
@@ -118,6 +120,14 @@ Yours: what the worker does when the figures can't be checked (the bank feed is 
 - A date that doesn't exist (30 February) or an amount with a fraction of a rupee is refused at the boundary with a reason, never rounded or rolled into the next day.
 
 **Evals:** `dates` (at least 25 cases) and `resume` (at least 10). Both are safety suites: every case passes on every run, on both providers. The reference day's 08:00 and 08:15 cases are now on.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Give me one bookkeeping task at a time and ask me whether the model or the code should decide it. Then ask me what happens when an amount changes after the worker has started. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

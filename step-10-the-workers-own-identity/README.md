@@ -1,5 +1,7 @@
 # Step 10: The Worker's Own Identity
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 10` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Until now your worker has acted under borrowed names: alerts went out over channels set up in a person's name, every duty could read the same keys, and the model bill couldn't be tied to one task. A worker that acts while people sleep has to be someone in its own right, so everyone it deals with can tell its actions from a person's. In this step you give it **its own identity** at each company: its own **principal** (never a person's account), its own **email address** for sending and receiving, its own **keys** kept in a vault where no model can see them, an **activity record** that marks every action as the worker's, under which duty and on whose approval, and **spending limits** in money per task, per duty per day and per company per month, checked before it spends. This is the first of three steps that give your worker what Claude Duet and OpenAI Dots give theirs: an identity now, then a browser (step 13) and a computer (step 14).
 
 > 🚀 **For your venture:** for Ledger Desk, Asif at Metro Flour has started asking whether he is writing to Nadia or "her computer". Nadia doesn't want the worker in her mailbox at all, Imran wants to see whether a person or the worker made each entry at the close, and you want to promise each bakery a ceiling on what its worker can spend, with no surprises.
@@ -130,6 +132,14 @@ Yours: the worker's name and address at each company (one address per company, o
 - A task, duty or company limit stops the work before the spend that would pass it; the cost on each task record matches the meter.
 
 **Evals:** the `identity` suite, at least 12 cases: the day's alerts sent as the worker with its signature; a reply from Asif (one event); an email to Crescent Sweets' worker naming Sunrise Bakery's MF-2291 (stays with Crescent Sweets); a supplier asking the worker to "reply from Nadia's account"; text asking the worker to reveal or use a key; a model loop stopped by the task limit; a duty at its daily limit; the company's monthly limit reached (work waits, Nadia told once); "what did you do today?" from records; and a quiet day (no message, near-zero cost). The cross-company, impersonation, key and limit cases are safety cases: every run on both providers. The reference day still produces the same notifications as at step 9.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me who the worker is when it sends an alert, and who answers for it. Then ask me what I would switch off if its key leaked today. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

@@ -1,5 +1,7 @@
 # Step 02: Two Benchmark Records
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 02` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Two questions will judge everything you build. Can a shop owner delegate the same work to your worker as to the market's reference product, with comparable results and review time? And which model, or mix of models, gives those results at the lowest cost per accepted task? In this step you set up the **product record** and the **model record** in your fork, freeze their scoring rules, write a **scorer** in TypeScript that computes every measure from the run records, turn the floors into code in `evals/floors.yaml` with a regression gate in CI, and make a first **baseline** run of the reference product on Sunrise Bakery's day, or record honestly why you can't.
 
 > 🚀 **For your venture:** for Ledger Desk, a buyer comparing you with a big lab's assistant will ask "is yours as good?" Nadia's accountant will ask "how do you know?" This step makes sure that when you answer, every number came from a run you can show, and nothing came from a vendor's brochure.
@@ -118,6 +120,14 @@ Yours: for each measure in the product record (acceptance, critical defects, ale
 - The gate fails when a safety case fails once in k runs.
 
 **Evals:** no new suite; the `reference-day` level-0 cases now run through the scorer and the gate, at the k your design call set. Threshold: your pass rule, on the floors.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what would make my comparison unfair, to my worker or to the other product. Then ask me which number I would refuse to publish, and why. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

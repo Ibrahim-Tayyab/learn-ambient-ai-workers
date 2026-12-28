@@ -1,5 +1,7 @@
 # Step 16: Many Models and the League
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 16` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 One worker doesn't need one model. In this step a small model **classifies** each event and a stronger one **drafts**, with a minimal structured record between them; each duty has a **route** chosen by policy, capability and budget, with escalation within a cap and failover only to a preapproved route. Then you run the **model league**: every candidate route on held-out cases it was never tuned on, scored in pairs against the incumbent, with pass^k and **cost per accepted task** (retries and review included). A challenger runs in shadow, and is promoted only if it meets every rule; on any regression, the previous route comes back.
 
 > 🚀 **For your venture:** for Ledger Desk, sorting 49 routine emails doesn't need the model that drafts a careful reply to a supplier. The league tells you, with evidence, which cheaper model can take which part of the work, and when a new model is worth switching to.
@@ -117,6 +119,14 @@ routes and the handoff schema, the `routes` suite and report, the league table, 
 - A league row with missing token counts, or with an invented fact in any answer, is an evidence gap: it is shown, marked and never promoted.
 
 **Evals:** `routes` (at least 15 cases) and the league on the holdout. High-risk holdout cases run at least three times per route; pass^k is reported with k and n.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me why I route this event to the small model and that one to the larger. Then ask me what the cheapest model really cost me, counting the work that had to be done again. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

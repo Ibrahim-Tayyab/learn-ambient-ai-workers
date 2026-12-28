@@ -1,5 +1,7 @@
 # Step 06: Triggers, Once per Event
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 06` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Now the worker wakes up on its own. In this step it gets its **triggers**: the morning brief on a schedule, new mail and bank rows as events on a queue, a resume when Nadia replies or Imran approves, and a **missed wakeup** recovered after downtime. Every event is **deduplicated** by tenant, duty and source event ID before any model is called, every intended action gets its own action key, and a draft and its inbox entry are saved together or not at all. You also measure what the worker costs while it waits, and prove that it really sleeps.
 
 > 🚀 **For your venture:** for Ledger Desk, the monthly close already starts on a schedule. Now the worker also notices the Metro Flour email at 08:00 without anyone asking, and when the same email arrives again at 08:01, it knows it has already seen it and spends nothing on it.
@@ -124,6 +126,14 @@ Yours: which of Nadia's duties run on a schedule, which on events and which on b
 - Each event key moves from `processing` to `done`. A crash after an event is claimed but before it is done leaves it claimable again once its lease runs out, and the retry finishes it once; a redelivery while the lease is live does nothing. The lease is timed on the worker's own clock (a `now` your tests pass in), not the wall clock, so the test is exact.
 
 **Evals:** `triggers` (at least 12 cases) and `dedupe` (at least 15). `dedupe` is a safety suite.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what happens if the same email arrives twice, and if a wake-up is missed. Then ask me what my worker costs while it waits, and how I measured it. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

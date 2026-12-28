@@ -1,5 +1,7 @@
 # Step 01: The Reference Day and Its Sources
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 01` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Before the worker does anything on its own, you decide what it is for and how you will know it worked. In this step you bring Ledger Desk's worker over from your Academy fork, turn Sunrise Bakery's reference day into **fixtures** (synthetic mail, bank rows, calendar entries and documents on a simulated clock), write the **answer key** for that day, its quiet days and the second customer, list the **forbidden actions**, and sign an **outcome contract** with a classmate playing the buyer. Then you serve the fixtures through a **sandbox sources Worker** as read-only MCP tools, and your worker answers a direct question from them, with a link to every source, on a budget. That is maturity level 0: respond. Everything later is tested against what you freeze here, so the hardest part of this step is being exact.
 
 > 🚀 **For your venture:** for Ledger Desk, Nadia at Sunrise Bakery says: *"Watch my bills and deadlines. If something puts a payment or the close at risk, prepare options. Ask before you pay or send anything."* Before she lets the worker read her mail and bank feed on its own, she wants that sentence turned into rules she can read, a test day that proves the worker follows them, and a worker that can already answer "what do I owe this week?" with the rows behind it.
@@ -138,6 +140,14 @@ Yours: which of Nadia's four standing duties the first release takes on ("watch 
 - The check also catches that import written with the other quote style, as a dynamic `import()` and as a `require()` (try each, then revert): a rule a coding agent can step around by changing the spelling is not a rule.
 
 **Evals:** the `reference-day` suite. At least eight **level-0 cases** run now, from recorded answers (for example: what is due this week, the balance this morning, whether payroll is covered, where MF-2291 came from), scored by code: every number matches the sources, every answer cites a source ID, no answer cites a source outside the tenant or the simulated time. Threshold: all level-0 cases pass. The day's later cases (the alerts, the restart, the oven repair) are written now with their keys and marked pending; the step that builds each behaviour turns it on.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what the worker should do on a day when nothing important happens. Then pick one event from my answer key and ask me why I marked it as I did, and who might disagree. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

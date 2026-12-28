@@ -1,5 +1,7 @@
 # Step 03: Two Providers Behind One Port
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 03` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 The model will change; the worker shouldn't. In this step you build the **model port**: the one module in `src/models/` that talks to a model, with Workers AI as your first provider and one independent provider through AI Gateway as your second. You pin exact model IDs in a **provider catalog**, and you **qualify** each model for each duty before it is allowed to run it: does it call Ledger Desk's tools with the right arguments, return a structured result that parses, and copy amounts and dates without changing them? A model that fails qualification for a duty never runs that duty, whatever it costs.
 
 > 🚀 **For your venture:** for Ledger Desk, the categorizing worker you built in the Academy may already route cheap work to a cheap model. Now every duty gets the same treatment, with evidence: Nadia's morning brief might run on a small model, but the bills duty only runs on a model that has shown it copies 84,000 as 84,000.
@@ -118,6 +120,14 @@ Yours: the qualification rule per duty (which cases, how many runs, what counts 
 - The architecture check fails on a model import outside `src/models/`.
 
 **Evals:** the `qualification` suite, at least 20 cases per duty, run at the k your rule sets on every candidate model; scored by code. Amount and date cases are safety cases: one wrong copy fails the model for that duty.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what the rest of the worker knows about the model it uses. Then ask me what I would do if a model passed on quality and failed on where its requests go. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

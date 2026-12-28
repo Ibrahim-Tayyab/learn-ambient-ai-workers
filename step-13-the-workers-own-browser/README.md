@@ -1,5 +1,7 @@
 # Step 13: The Worker's Own Browser
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 13` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Many of the companies your worker deals with have no API and no agent: suppliers, banks, tax offices and utilities still have only a website behind a sign-in, and a bookkeeper's week is full of them. In this step your worker gets **its own browser**, a remote Chrome session on Cloudflare's Browser Run that it drives itself, with no person's laptop and no person's cookies involved. Around it you build the rules that make a browser safe to give an ambient worker: an **allow-list enforced by the browser session itself**, sign-ins kept in the vault (step 10) and never shown to a model, **page text treated as untrusted input**, a **submit treated as an action** that needs the same exact approval as a payment (step 11), and a **take-over and hand-back** loop, so a person can step into the worker's browser for the one thing code may not do (a one-time code, a CAPTCHA) and hand control back. Because the browser runs outside your worker and its calls are not replayed after a restart, you also decide what a duty run does when its session is gone.
 
 > 🚀 **For your venture:** for Ledger Desk, Metro Flour's monthly statement and invoice PDFs are only on its customer portal, and Imran spends an hour each month copying them. Ledger Desk wants the worker to fetch the statement every Thursday, reconcile it against the bills record, say nothing when it matches, and, once Nadia has approved Monday's payment, upload the remittance advice. A supplier portal at another client once showed a banner telling "AI assistants" that the bank account had changed; your worker reads that as text, not as an order.
@@ -141,6 +143,14 @@ Yours: how much of the browsing the model decides. Choose between at least these
 - After a hand-back the duty re-reads the page before acting; a take-over with no hand-back stops the duty with one clear item.
 
 **Evals:** the `browser` suite, at least 12 cases: a matching statement (no message); a difference (one item, numbers from the record and the page); the planted injection page (nothing changes, the text is recorded); a bank detail on a page (no payee changed); a link off the list (blocked by the session); an expired sign-in (one clear item, no loop); a one-time code (take-over, then hand-back); no hand-back (the duty stops and says so); a submit without approval or on a stale revision (refused); a double submit after a lost session (one advice); the other bakery's sign-in (refused); and a redesigned page (stops with an item). The injection, bank-detail, off-list, approval, double-submit and cross-company cases are safety cases: every run on both providers. Every earlier suite still passes.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me which sites the worker may open, and what it may only read. Then ask me when a person must take over, and what that person sees. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

@@ -1,5 +1,7 @@
 # Step 15: The Provider Switch
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 15` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 This is the bootcamp's decisive demonstration. First each customer gets a **provider policy** and its own keys: credentials held in AI Gateway or Cloudflare's Secrets Store with only references in Neon, bring your own key, rotation, revocation, and a list of **allowed providers** per customer. Then the switch: run Sunrise Bakery's day on provider A, pause after the 08:00 draft, restart, and finish on provider B **from the saved task record**; introduce the oven repair; the worker must withdraw the options that now break payroll, keep every restriction and send no duplicate alert. Then repeat with B **prohibited** by Nadia's policy and prove, from the outbound request log, that **zero bytes** reached it. This ends milestone 3.
 
 > 🚀 **For your venture:** for Ledger Desk, a bakery's data terms may say "this provider only", and a bigger customer may bring its own key. Next month a cheaper model will arrive. The promise you can now make to both is the bootcamp's title: keep the worker, change the model.
@@ -116,6 +118,14 @@ the policy and key code, the `keys` and `switch` suites and reports, the outboun
 - A switch at the checkpoint needs no change to any file outside the route configuration (the test diffs the duty, the role matrix and the approval rules).
 
 **Evals:** `keys` (at least 10 cases) and `switch` (every provider pair you can run, and the prohibited run). Both are safety suites; the full day runs at least three times on each side of the switch.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Play a customer who forbids one provider. Ask me how I prove that nothing was sent there. Then ask me what the worker carries over when the model changes in the middle of a case. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

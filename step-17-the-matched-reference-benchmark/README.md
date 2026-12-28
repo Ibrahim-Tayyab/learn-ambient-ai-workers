@@ -1,5 +1,7 @@
 # Step 17: The Matched Reference Benchmark
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 17` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 Now the comparison a buyer will ask about. In this step you freeze a matched benchmark between your worker and the reference product (Claude Duet, with OpenAI's Dots as the second reference: a row in every table, and where you can't run it, each cell says unavailable and why): first with **identical inputs** (the same exported mail, bank rows, calendar and documents in a test account, the same permissions, the same deadlines), then through each system's **normal integrations**. Outputs are **scored blind** with the names masked, by code where the key allows and by a calibrated judge and a classmate where it doesn't. You record the **owner's effort** on each side, and publish both benchmark records, with every cell labelled measured, documented or unavailable.
 
 > 🚀 **For your venture:** for Ledger Desk, a bakery owner who already pays for a big lab's plan will ask why she should also pay you. The honest answer is a table: where your worker is as good, where it is worse, what each costs her in money and minutes, and what neither can do yet.
@@ -112,6 +114,14 @@ Yours: how you make the two systems' inputs and permissions match where their pr
 - Duet and Dots each have a row in every table, and `benchmarks/scorecard.md` ([the scorecard](../docs/meet-or-beat-scorecard.md)) has a verdict and an evidence label in every row. **Not enough evidence** is an allowed verdict.
 
 **Evals:** no new suite. The matched runs reuse `reference-day`, `alerts`, `untrusted` and the quiet days; the floors apply to your worker's side exactly as before.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Play a buyer who doesn't believe my benchmark. Ask me what was the same on both sides, who scored it and where my worker lost. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 
