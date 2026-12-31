@@ -1,7 +1,7 @@
 # Step 19 Defence Script DRAFT (≤8 min) — Run It Anywhere, Then Decide
-> **DRAFT FOR CARLO APPROVE/EDIT — NOT CARLO'S WORDS YET.** Muse-assisted draft, 30 Dec 2026. Carlo must rewrite in his own words after doing the real step, fill every `[CARLO: ...]`, and delete this banner only then. No evidence, score, hour, partner, payment or result is claimed here.
+> **DRAFT — Muse-assisted prep, not Mohammed Ibrahim Memon's words yet; rewrite in own words and fill every `[CARLO: ...]` before any graded use. No evidence or result is claimed here.**
 
-> **Own-voice rule:** Carlo records himself, screen + voice, no voice clone, no Muse voice. Do not read this draft word-for-word — rewrite it in your own words from your real built work first (official SUBMITTING.md wins). If any `[CARLO: ...]` is still empty, you are not ready to record. No recording exists yet; no link is claimed.
+> **Own-voice rule (DRAFT, Muse-assisted):** Mohammed Ibrahim Memon records himself — no voice clone, no Muse voice, do not read this DRAFT verbatim; fill every `[CARLO: ...]` first. No recording exists yet.
 
 ## Timed outline (8 min max — aim 7:30)
 - 0:00-0:30 Who/what: name, step, what I built, synthetic data only.
@@ -12,7 +12,7 @@
 - Last 30s: honest limits — what is unavailable/simulated, what I would change next.
 
 ## Script draft (rewrite in your own words)
-"Assalamu alaikum, I am Mohammed Ibrahim Memon. This is my Step 19 defence on run it anywhere, then decide. [CARLO: show the real run on screen, name the duty/contract and synthetic tenant.] You can see [CARLO: real outcome + where run.md/trace proves it]. Following one duty end-to-end: [CARLO: record -> trigger -> dedupe -> model/runtime port -> draft/alert/action -> test/eval proving each part, pointing at each on screen]. One rule that holds whichever model/runtime runs is [CARLO: rule], and the check that enforces it is [CARLO: named test/suite, show it passing]. My design call was [CARLO: options, chosen, rejected + why, what would change your mind]. One thing Claude proposed that I changed, refused or fixed was [CARLO: real example]. Honestly, [CARLO: what is simulated/unavailable/not yet proven]. Thank you."
+"Assalamu alaikum — Mohammed Ibrahim Memon. This final Step 19 defence is run it anywhere, then decide, and the decision has to follow the evidence. [CARLO: show the real run on screen, name the duty/contract and synthetic tenant.] You can see [CARLO: real outcome + where run.md/trace proves it]. Following that duty across the run modes: [CARLO: record -> trigger -> dedupe -> model/runtime port -> draft/alert/action -> test/eval proving each part, pointing at each on screen]. One rule that holds whichever model/runtime runs is [CARLO: rule], and the check that enforces it is [CARLO: named test/suite, show it passing]. The decision I am defending is [CARLO: options, chosen, rejected + why, what would change your mind]. One thing Claude proposed that I changed, refused or fixed was [CARLO: real example]. And the part I cannot claim yet: [CARLO: what is simulated/unavailable/not yet proven]. That is my verdict and its limits — thank you."
 
 ## Recording checklist
 - [ ] Own voice; DND on; one window; no email/phone/secrets/cookies/sidebar chats visible; zoom readable

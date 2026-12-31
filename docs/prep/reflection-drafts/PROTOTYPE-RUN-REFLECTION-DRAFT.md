@@ -1,11 +1,6 @@
 # Prototype-run reflection DRAFT — B5 Ambient AI Workers
 
-> **DRAFT FOR CARLO REVIEW — not final, not graded evidence.**
-> Written by Muse from the actual prep-prototype run logged in
-> `../RUN-LOG-DEC31.md` (2026-12-31 (Asia/Karachi, early morning PKT)). Carlo: rewrite in your own words after you
-> run/reproduce this yourself, fill every `[CARLO: ...]`, and only then use
-> any of it in a step folder. Nothing here claims a personal experience,
-> score, interview or completed step.
+> **DRAFT — Muse-written from the prep-prototype run in `../RUN-LOG-DEC31.md` (2026-12-31); not final or graded evidence. Mohammed Ibrahim Memon: rewrite in own words after reproducing it and fill every `[CARLO: ...]` before any step-folder use.**
 
 ## What actually ran (verifiable)
 9 unit tests plus synthetic demo: duplicate event ignored, quiet-hours inbox vs critical interrupt, payroll shortfall flagged (balance 500000 vs payroll 800000 cents, 2 days), provider switch keeps duty and sends zero prohibited bytes, approved-revision send gate.

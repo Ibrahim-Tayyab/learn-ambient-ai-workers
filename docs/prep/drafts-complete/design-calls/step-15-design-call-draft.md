@@ -1,9 +1,9 @@
 # Step 15 Design-Call DRAFT — The Provider Switch
-> **DRAFT FOR CARLO APPROVE/EDIT — NOT CARLO'S WORDS YET.** Muse-assisted draft, 30 Dec 2026. Carlo must rewrite in his own words after doing the real step, fill every `[CARLO: ...]`, and delete this banner only then. No evidence, score, hour, partner, payment or result is claimed here.
+> **DRAFT — Muse-assisted prep, not Mohammed Ibrahim Memon's words yet; rewrite in own words and fill every `[CARLO: ...]` before any graded use. No evidence or result is claimed here.**
 
 Upstream folder: `step-15-the-provider-switch/` · Bootcamp: B5 Ambient AI Workers (Part II) · Focus: keys+provider policy per customer, switch at checkpoint, zero bytes to prohibited provider. DEFENCE 3
 
-> Gate reminder: the real design call goes in the step `NOTES.md` Decisions table, in Carlo's words, committed BEFORE the code that builds it. Changing mind later = new dated row, never rewrite the first. This draft is for Carlo to approve/edit/reject — it is not that commit.
+> Gate (DRAFT, Muse-assisted): the real design call goes in the step `NOTES.md` Decisions table in Mohammed Ibrahim Memon's words, committed before code; this draft is not that commit.
 
 ## Design-call question (draft)
 How does switching provider prove duties/permissions/approvals did not change?
@@ -13,7 +13,7 @@ How does switching provider prove duties/permissions/approvals did not change?
 - **Option B:** Switch by editing duty prompts per provider
 - [CARLO: add Option C if you see one, or delete an option you would never take and say why.]
 
-## Draft recommendation for Carlo approve/edit
+## Draft recommendation for Mohammed Ibrahim Memon to approve/edit
 Checkpoint switch, policy enforced in code, zero-bytes proof from outbound log.
 - Why (draft): it keeps the safety/honesty gates provable in tests and evidence, and it does not borrow authority the worker has not been granted.
 - [CARLO: agree / disagree in your own words. If you choose differently, your reason is the design call — write it.]
@@ -24,7 +24,7 @@ Per-provider duty edits — extra fail: switch needing duty/permission/approval 
 ## What would change my mind (draft)
 A customer bans a provider; policy change is data + test, duties untouched.
 
-## Carlo decision (fill before code, real step)
+## Decision by Mohammed Ibrahim Memon (fill before code, real step)
 - [ ] I approve the draft recommendation / [ ] I edited it / [ ] I chose another option
 - My decision in my own words: [CARLO: 2-4 sentences]
 - Date decided: ___  Committed before code? [ ] yes, commit SHA: ___

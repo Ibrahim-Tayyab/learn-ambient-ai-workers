@@ -1,8 +1,7 @@
 # Step 07 Reflection DRAFT — When to Interrupt
-> **DRAFT FOR CARLO APPROVE/EDIT — NOT CARLO'S WORDS YET.** Muse-assisted draft, 30 Dec 2026. Carlo must rewrite in his own words after doing the real step, fill every `[CARLO: ...]`, and delete this banner only then. No evidence, score, hour, partner, payment or result is claimed here.
+> **DRAFT — Muse-assisted prep, not Mohammed Ibrahim Memon's words yet; rewrite in own words and fill every `[CARLO: ...]` before any graded use. No evidence or result is claimed here.**
 
 Upstream folder: `step-07-when-to-interrupt/` · Bootcamp: B5 Ambient AI Workers (Part II) · Focus: labelled events, alert precision/recall, quiet hours/days, maturity scale per duty
-
 
 ## Draft to approve/edit (replace bracketed parts with real experience)
 This step was about labelled events, alert precision/recall, quiet hours/days, maturity scale per duty. The main idea I am taking from it is that attention is the owner's money; spend it only where evidence says it pays.
@@ -17,8 +16,8 @@ Next time I would [CARLO: one concrete change]. This connects to the next step b
 2. [CARLO: what does not work / is unavailable, honestly labelled]
 3. [CARLO: what I would do differently next step]
 
-## Carlo fill-in (real values only)
+## Fill-in by Mohammed Ibrahim Memon (real values only)
 - URLs/resources actually used (top of NOTES.md): ___
 - Hours (real): ___  Date done: ___
 - run.md / trace.png / evals/report.md paths (real): ___
-- Tag created by Carlo after real evidence: `step-07-done` [ ] not yet
+- Tag created by Mohammed Ibrahim Memon after real evidence: `step-07-done` [ ] not yet

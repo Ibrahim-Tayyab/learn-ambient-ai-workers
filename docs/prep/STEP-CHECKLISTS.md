@@ -1,8 +1,8 @@
-> **PREP — NOT GRADED EVIDENCE.** Prepared 30 Dec 2026 by Muse for Carlo's planning/rehearsal. This is not a step submission, not run evidence, not a defence, and claims no score. Official work must be built by Carlo in the step folders, with his own design calls, prompts, commits and own-voice defences.
+> **PREP — NOT GRADED EVIDENCE (DRAFT, Muse-assisted).** Planning/rehearsal only, no score or submission claimed; Mohammed Ibrahim Memon must build official work in the step folders with own design calls, prompts, commits and own-voice defences.
 
 # Step checklists 00-19 (official roadmap, 30 Dec 2026)
 
-Per step also: sync fork first; design call committed before code; own PROMPTS.md; NOTES.md with URLs/resources + 3 reflection lines; run.md+trace.png (step 3+: both providers); step 2+: evals/report.md + benchmark records labelled; work-checker skill before commit; Carlo commits + tags `step-NN-done` himself. Safety floors: named safety suites pass every run/provider; high-risk cases k>=3 with pass^k; no invented amount/date/balance/payee.
+Per step also: sync fork first; design call committed before code; own PROMPTS.md; NOTES.md with URLs/resources + 3 reflection lines; run.md+trace.png (step 3+: both providers); step 2+: evals/report.md + benchmark records labelled; work-checker skill before commit; Mohammed Ibrahim Memon commits + tags `step-NN-done` himself. Safety floors: named safety suites pass every run/provider; high-risk cases k>=3 with pass^k; no invented amount/date/balance/payee.
 
 ## Step 00 — readiness-check (2-3h, not graded)
 - [ ] Readiness check: Ledger Desk fork, spending limits, reference-product access recorded, provider catalog pinned
@@ -107,4 +107,3 @@ Per step also: sync fork first; design call committed before code; own PROMPTS.m
 - [ ] Acceptance tests/evals in step README pass; regression gate green
 - [ ] Evidence honest: measured/documented/unavailable, answer key frozen before scored run
 - [ ] **Defence at step 19**: own-voice recording, link in NOTES.md (see DEFENCE-OUTLINES.md)
-

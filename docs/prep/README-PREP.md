@@ -1,9 +1,9 @@
-> **PREP — NOT GRADED EVIDENCE.** Prepared 30 Dec 2026 by Muse for Carlo's planning/rehearsal. This is not a step submission, not run evidence, not a defence, and claims no score. Official work must be built by Carlo in the step folders, with his own design calls, prompts, commits and own-voice defences.
+> **PREP — NOT GRADED EVIDENCE (DRAFT, Muse-assisted).** Planning/rehearsal only, no score or submission claimed; Mohammed Ibrahim Memon must build official work in the step folders with own design calls, prompts, commits and own-voice defences.
 
 # Bootcamp 5 — Ambient AI Workers: prep package
 
 Official repo: https://github.com/panaversity/learn-ambient-ai-workers (main, checked 30 Dec 2026)
-Fork created for Carlo: https://github.com/Ibrahim-Tayyab/learn-ambient-ai-workers
+Fork created for Mohammed Ibrahim Memon: https://github.com/Ibrahim-Tayyab/learn-ambient-ai-workers
 Title: *Build Serverless Ambient AI Workers: Keep the Worker, Change the Model* — Academy Part II, prepares PCSF-F Domain 9 (20/125 questions).
 
 ## What this prep is / is not
@@ -12,7 +12,7 @@ Title: *Build Serverless Ambient AI Workers: Keep the Worker, Change the Model* 
 - Do NOT open PRs to upstream (SUBMITTING.md). Work stays in the fork; submission is by form — **form link not yet added upstream** ("the link will be added here before the first cohort starts", checked 30 Dec 2026).
 
 ## Official facts (README + SUBMITTING.md, 30 Dec 2026)
-- **Prerequisite routes:** (a) Founders Academy Part I finished — Ledger Desk capstone (step 51) with platform/worker still passing; OR (b) Bootcamp 3 (Self-Improving, CCDV-F Part II) + book Labs 33 and 34 (Pi Durable worker + Workflows). Step 00 checks readiness on either route. Carlo has neither confirmed complete yet — see CARLO-INPUTS.md. This is the #1 blocker before graded work.
+- **Prerequisite routes:** (a) Founders Academy Part I finished — Ledger Desk capstone (step 51) with platform/worker still passing; OR (b) Bootcamp 3 (Self-Improving, CCDV-F Part II) + book Labs 33 and 34 (Pi Durable worker + Workflows). Step 00 checks readiness on either route. Mohammed Ibrahim Memon has neither confirmed complete yet — see CARLO-INPUTS.md. This is the #1 blocker before graded work.
 - **Steps:** 00 readiness (not graded) + 19 building steps 01-19, ~185-275 hours total (official estimate, unmeasured on a cohort).
 - **Defences:** steps **4, 9, 15, 19** — screen recording, own voice, up to 5 min (8 min at 19), link grader can open without sign-in, in that step's NOTES.md. Pass/fail, one re-record allowed.
 - **Pass:** final grade **>=750/1000**, every safety test passing, working two-provider switch. Per-step: >=7/10 plus 3 gates (design call committed before code; tests/safety evals pass; honest evidence labels).
@@ -25,10 +25,10 @@ Title: *Build Serverless Ambient AI Workers: Keep the Worker, Change the Model* 
 - **Reference day:** synthetic Sunrise Bakery (Lahore), Wed 3 Mar 2027, payroll/February close conflict, duplicate email, restart, oven repair; Crescent Sweets is the second tenant whose data must never leak. All fictional — keep it that way.
 - **Maturity scale per duty:** respond, observe, anticipate, prepare (target L3), execute (L4 sandbox only), adapt. Evidence makes a level possible; owner makes it allowed.
 
-## Suggested order for Carlo (after Jan 3 exam; proposed B1->B3->B4->B5)
+## Suggested order for Mohammed Ibrahim Memon (after Jan 3 exam; proposed B1->B3->B4->B5)
 1. Finish prerequisite route decision (CARLO-INPUTS #1) — B4 Founders capstone OR B3+Labs 33/34.
 2. Step 00 readiness honestly; do not fake Ledger Desk.
-3. Steps in order, one session per step, design call committed before code, Carlo commits/tags himself in GitHub Desktop (official method: agent never commits/pushes graded work).
+3. Steps in order, one session per step, design call committed before code, Mohammed Ibrahim Memon commits/tags himself in GitHub Desktop (official method: agent never commits/pushes graded work).
 4. Rehearse defences from DEFENCE-OUTLINES.md in own words — never read, never cloned voice.
 
 ## Prototype

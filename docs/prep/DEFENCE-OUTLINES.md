@@ -1,10 +1,10 @@
-> **PREP — NOT GRADED EVIDENCE.** Prepared 30 Dec 2026 by Muse for Carlo's planning/rehearsal. This is not a step submission, not run evidence, not a defence, and claims no score. Official work must be built by Carlo in the step folders, with his own design calls, prompts, commits and own-voice defences.
+> **PREP — NOT GRADED EVIDENCE (DRAFT, Muse-assisted).** Planning/rehearsal only, no score or submission claimed; Mohammed Ibrahim Memon must build official work in the step folders with own design calls, prompts, commits and own-voice defences.
 
 # Defence outlines — steps 4, 9, 15, 19 (own voice, talk don't read)
 
 Official shape (SUBMITTING.md §10): screen recording with your voice, <=5 min (8 min step 19), link grader opens without sign-in, in step NOTES.md. Cover 4 things each time: (1) it works — one run <1 min; (2) one duty end-to-end: record -> trigger -> dedupe -> model port -> draft/alert -> test/eval proving each part; (3) one rule that holds whichever model runs + enforcing check; (4) one own design call: options, chosen, rejected+why, what would change your mind + one thing Claude proposed that you changed/refused/fixed. Grader may ask for a short live defence.
 
-These are rehearsal prompts only — answers must come from Carlo's real built work. Do not record from this file, do not clone voice.
+These are rehearsal prompts only — answers must come from Mohammed Ibrahim Memon's real built work. Do not record from this file, do not clone voice.
 
 ## Defence 1 — Step 04 (dates, money, record)
 - Show: paused task resumed after restart; a balance/payroll figure computed by code, not model.
